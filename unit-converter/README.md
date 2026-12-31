@@ -1,5 +1,18 @@
-Hello this is my react+typescript web calculator app to convert temperature(C to F or vice verca) or to convert length(Km to Mi or voce verca).
-to run this on your device:
-clone the repo
-run npm install
-npm run dev
+# Unit Converter Calculator
+
+A React + TypeScript web calculator for quick temperature and length conversions with an iOS-inspired keypad layout.
+
+## Supported Conversions
+
+- **Temperature:** Celsius (`°C`) ↔ Fahrenheit (`°F`)
+- **Length:** Kilometers (`km`) ↔ Miles (`mi`)
+
+## Getting Started
+
+1. Clone the repository:
+   ```bash
+   git clone <your-repo-url>
+   cd <your-repo-folder>
+   npm install
+   npm run dev
+   ```
