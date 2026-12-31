@@ -47,8 +47,22 @@ const unit_converter = () => {
     <div>
       <label>Convert from:</label>
       <textarea value={inputValue} readOnly />
+      {convertUnit === 'C' ? (
+        <label>Fahrenheit</label>
+      ) : convertUnit === 'F' ? (
+        <label>Celsius</label>
+      ) : convertUnit === 'Mi' ? (
+        <label>Kilometers</label>
+      ) : (
+        <label>Miles</label>
+      )}
       <label>Convert to:</label>
-      <textarea value={convertUnit} onChange={(e) => setConvertUnit(e.target.value)} />
+      <select value={convertUnit} onChange={(e) => setConvertUnit(e.target.value)}>
+        <option value="C">Celsius</option>
+        <option value="F">Fahrenheit</option>
+        <option value="Mi">Miles</option>
+        <option value="Km">Kilometers</option>
+      </select>
       <div>
         <button onClick={() => handleButtonClick('1')}>1</button>
         <button onClick={() => handleButtonClick('2')}>2</button>
