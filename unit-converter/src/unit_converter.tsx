@@ -1,4 +1,5 @@
 import  {useState} from 'react'
+import './unit_converter.css'
 
 const unit_converter = () => {
 
@@ -46,7 +47,9 @@ const unit_converter = () => {
     }
   }
   return (
-    <div>
+    <div className='container'>
+      <div className='calculator'>
+        <div className='display'>
       <label>Convert from:</label>
       <textarea value={inputValue} readOnly />
       {convertUnit === 'C' ? (
@@ -65,33 +68,38 @@ const unit_converter = () => {
         <option value="Mi">Miles</option>
         <option value="Km">Kilometers</option>
       </select>
-      <div>
+      </div>
+      <div className='buttons'>
         <button onClick={() => handleButtonClick('1')}>1</button>
         <button onClick={() => handleButtonClick('2')}>2</button>
         <button onClick={() => handleButtonClick('3')}>3</button>
       </div>
-      <div>  
+      <div className='buttons'>  
         <button onClick={() => handleButtonClick('4')}>4</button>
         <button onClick={() => handleButtonClick('5')}>5</button>
         <button onClick={() => handleButtonClick('6')}>6</button>
       </div>
-      <div>
+      <div className='buttons'>
         <button onClick={() => handleButtonClick('7')}>7</button>
         <button onClick={() => handleButtonClick('8')}>8</button>
         <button onClick={() => handleButtonClick('9')}>9</button>
       </div>
-      <div>
+      <div className='buttons'>
         <button onClick={() => handleButtonClick('.')}>.</button>
         <button onClick={() => handleButtonClick('0')}>0</button>
         <button onClick={handleBackspace}>⌫</button>
       </div>
-      <div>
+      <div className='buttons'>
         
         <button onClick={handleClear}>C</button>
         
         <button onClick={() => handleConvert(inputValue, convertUnit)}>=</button>
+      </div >
+      <div className='display'>
+        <label>Converted value:</label>
+        <textarea value={[convertedValue, convertUnit].join('  ')} readOnly />
       </div>
-      <div><label>Converted value:</label> <textarea value={[convertedValue, convertUnit].join('  ')} readOnly /> </div>
+      </div>
     </div>
   )
 }
