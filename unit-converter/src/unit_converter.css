@@ -107,7 +107,19 @@ button:active {
 }
 
 .btn-equals {
-    background-color: #0e7490;
-    border-color: #22d3ee;
+    background-color: #ff9f0a;
+    border-color: #ff9f0a;
+    color: #ffffff;
     font-weight: 600;
+}
+
+.btn-equals:hover {
+    background-color: #ffb340;
+    border-color: #ffb340;
+}
+
+.btn-equals:active {
+    transform: scale(0.96);
+    background-color: #e08600;
+    border-color: #e08600;
 }

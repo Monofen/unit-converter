@@ -91,9 +91,9 @@ const unit_converter = () => {
       </div>
       <div className='buttons'>
         
-        <button onClick={handleClear}>C</button>
+        <button className='btn-clear' onClick={handleClear}>C</button>
         
-        <button onClick={() => handleConvert(inputValue, convertUnit)}>=</button>
+        <button className='btn-equals' onClick={() => handleConvert(inputValue, convertUnit)}>=</button>
       </div >
       <div className='display'>
         <label>Converted value:</label>
